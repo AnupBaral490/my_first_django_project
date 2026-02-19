@@ -1,0 +1,697 @@
+
+{% extends "base.html" %}
+{% load static %}
+{% block projectsactive %} active {% endblock projectsactive %}
+{% block title %}Projects {% endblock title %}
+{% block body %}
+    
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+     <!-- <div class="container my-3">
+        <h2 class="text-center my-3 py-3">My Projects</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://media.istockphoto.com/id/1356364287/photo/close-up-focus-on-persons-hands-typing-on-the-desktop-computer-backlit-keyboard-screens-show.jpg?b=1&s=612x612&w=0&k=20&c=gmCeQtZj_tBo32I9McGpKy79EyXKLLjAj1DMx9Kfe0k=" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Designer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://img.freepik.com/free-photo/cyber-security-expert-working-with-technology-neon-lights_23-2151645607.jpg?size=626&ext=jpg&ga=GA1.1.1880011253.1728691200&semt=ais_hybrid" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Developer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://i.pinimg.com/736x/38/0b/ca/380bca7954f55aec664bf03624f4126e.jpg" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Entertainer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+-->
+      
+   <!--
+      <div class="container my-5">
+        <div class="row align-items-center">
+          
+          <div class="col-md-6">
+            <h2 class="fw-bold">INNOVATIVE, PROGRESSIVE, AND RESULTS-DRIVEN</h2>
+            <p>
+              More than just a workout - it's part of a program. A program specifically designed to burn fat, build muscle, and get you results. 
+              Our huge variety of 14 class types is carefully curated in a scientific and progressive nature based on the power of 3. Each week 
+              will activate your 3 muscle fiber types, work through your 3 planes of movement, and stress your 3 energy systems.
+            </p>
+          </div>
+          
+          <div class="col-md-6 text-center">
+            <img src="/static/img/bp.jpeg" class="rounded-circle mb-3" alt="Trainer 1" width="400" height="400">
+          </div>
+        </div>
+      </div>-->
+
+      <div class="container my-5">
+        <div class="row align-items-center">
+          <!-- Left Side: Text -->
+          <div class="col-md-6" style="text-align: left;">
+            <h2 class="fw-bold" style="font-size: 2.5rem; font-weight: bold; color: #007bff; margin-bottom: 1rem;">
+              INNOVATIVE, PROGRESSIVE, AND RESULTS-DRIVEN
+            </h2>
+            <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+              More than just a workout - it's part of a program. A program specifically designed to burn fat, build muscle, and get you results. 
+              Our huge variety of 14 class types is carefully curated in a scientific and progressive nature based on the power of 3. Each week 
+              will activate your 3 muscle fiber types, work through your 3 planes of movement, and stress your 3 energy systems.
+            </p>
+          </div>
+          <!-- Right Side: Image -->
+          <div class="col-md-6 text-center">
+            <img src="/static/img/bp.jpeg" class="rounded-circle mb-3" alt="Trainer 1" width="400" height="400"
+                 style="border: 5px solid #f8f9fa; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease;">
+          </div>
+        </div>
+      </div>
+      
+      <style>
+        /* Hover effect for image */
+        .text-center img:hover {
+          transform: scale(1.05);
+        }
+      
+        /* Responsive Design */
+        @media (max-width: 768px) {
+          .container {
+            padding-left: 1rem;
+            padding-right: 1rem;
+          }
+      
+          h2 {
+            font-size: 2rem;
+          }
+      
+          p {
+            font-size: 1rem;
+          }
+      
+          .text-center img {
+            width: 100%;
+            height: auto;
+            max-width: 300px;
+          }
+        }
+      </style>
+      
+      <div class="container my-5">
+        <h2 class="text-center fw-bold" style="font-size: 2.5rem; color: #007bff; margin-bottom: 1.5rem;">
+          OUR PROGRAMS
+        </h2>
+        <p class="text-center mb-4" style="font-size: 1.2rem; color: #555; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+          The goal of every week’s programming is to stress every energy system, train every muscle fiber type, and work through different planes of movement. 
+          Designed by an elite strength and conditioning coach, it’s a science-backed program originally developed for elite athletes, 
+          and is now accessible for all fitness levels.
+        </p>
+      </div>
+      
+      <style>
+        /* Center the title and make it bold with a blue color */
+        h2 {
+          font-size: 2.5rem;
+          font-weight: bold;
+          color: #007bff;
+          margin-bottom: 1.5rem;
+        }
+      
+        /* Style for paragraph to improve readability */
+        p {
+          font-size: 1.2rem;
+          color: #555;
+          line-height: 1.6;
+          max-width: 800px;
+          margin: 0 auto;
+        }
+      
+        /* Responsive Design for smaller screens */
+        @media (max-width: 768px) {
+          h2 {
+            font-size: 2rem;
+          }
+      
+          p {
+            font-size: 1rem;
+          }
+        }
+      </style>
+      
+     
+      <div class="container my-5">
+        <div class="row align-items-start">
+          <!-- Left Side: Video -->
+          <div class="col-md-6 d-flex justify-content-center">
+            <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 450px;">
+              <iframe 
+                src="https://www.youtube.com/embed/BCOyd5bZOlY" 
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+      
+          <!-- Right Side: Text -->
+          <div class="col-md-6">
+            <h4 class="fw-bold text-primary" style="font-size: 2rem; margin-bottom: 1rem;">CARDIO</h4>
+            <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+              Cardio exercise, short for cardiovascular exercise, is any physical activity that 
+              raises your heart rate and keeps it elevated for an extended period. It’s called “cardio”
+              because it primarily benefits the cardiovascular system, which includes your heart,
+              blood vessels, and lungs. Common examples include walking, running, cycling, swimming,
+              and dancing. These activities make your heart pump faster, improving its strength and
+              efficiency over time.
+            </p>
+            <a href="https://www.youtube.com/shorts/BCOyd5bZOlY?feature=share" 
+               target="_blank" class="text-decoration-underline text-primary" style="font-size: 1.125rem;">
+              Watch Video
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <style>
+        /* Video styling to ensure responsiveness */
+        .row iframe {
+          max-width: 100%;
+          height: auto;
+        }
+      
+        /* Text Section Styling */
+        .col-md-6 p {
+          font-size: 1.125rem;
+          color: #555;
+          line-height: 1.6;
+          margin-bottom: 1.5rem;
+        }
+      
+        .col-md-6 h4 {
+          font-size: 2rem;
+          font-weight: bold;
+          color: #007bff;
+          margin-bottom: 1rem;
+        }
+      
+        /* Responsive Design for smaller screens */
+        @media (max-width: 768px) {
+          .col-md-6 h4 {
+            font-size: 1.5rem;
+          }
+      
+          .col-md-6 p {
+            font-size: 1rem;
+          }
+      
+          .col-md-6 a {
+            font-size: 1rem;
+          }
+        }
+      </style>
+      
+        
+        <div class="container my-5">
+          <div class="row align-items-center">
+            <!-- Left Side: Video -->
+            <div class="col-md-6 d-flex justify-content-center">
+              <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 400px;">
+                <iframe 
+                  src="https://www.youtube.com/embed/dzqMf9UTBHY" 
+                  style="position: absolute; top: 0; left: 0; width: 120%; height: 100%;" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+        
+            <!-- Right Side: Text -->
+            <div class="col-md-6">
+              <h4 class="fw-bold text-primary" style="font-size: 1.8rem; margin-bottom: 1rem;">Machine-Based Exercises</h4>
+              <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+                Machine-based exercises in the gym use specialized equipment designed to guide your movements
+                and target specific muscle groups. These machines are great for beginners as they provide 
+                stability and reduce the risk of injury. Common examples include the leg press machine for
+                your lower body, the lat pulldown machine for your back, and the chest press machine for 
+                your upper body.
+              </p>
+              <a href="https://www.youtube.com/watch?v=dzqMf9UTBHY" target="_blank" class="text-decoration-underline text-primary" style="font-size: 1.125rem;">
+                Watch Video
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <style>
+          /* Responsive video iframe */
+          .row iframe {
+            max-width: 100%;
+            height: auto;
+          }
+        
+          /* Style for the text container */
+          .col-md-6 p {
+            font-size: 1.125rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+          }
+        
+          .col-md-6 h4 {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+          }
+        
+          /* Responsive Design */
+          @media (max-width: 768px) {
+            .col-md-6 h4 {
+              font-size: 1.5rem;
+            }
+        
+            .col-md-6 p {
+              font-size: 1rem;
+            }
+        
+            .col-md-6 a {
+              font-size: 1rem;
+            }
+          }
+        </style>
+        
+        
+        <div class="container my-5">
+          <div class="row align-items-start">
+            <!-- Left Side: Video -->
+            <div class="col-md-6 d-flex justify-content-center">
+              <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 400px;">
+                <iframe 
+                  src="https://www.youtube.com/embed/zBjhoIxcnF0" 
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+        
+            <!-- Right Side: Description -->
+            <div class="col-md-6">
+              <h4 class="fw-bold text-primary" style="font-size: 2rem; margin-bottom: 1rem;">Leg Workout</h4>
+              <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+                Leg exercises in the gym focus on strengthening and toning the muscles of your lower body,
+                including the quads, hamstrings, glutes, and calves. Common leg exercises include squats,
+                leg presses, lunges, and deadlifts, which build strength and improve stability. Machines 
+                like the leg curl and leg extension help isolate specific muscles, making leg day essential 
+                for overall fitness, balance, and athletic performance.
+              </p>
+              <a href="https://www.youtube.com/shorts/zBjhoIxcnF0" 
+                 target="_blank" 
+                 class="text-decoration-underline text-primary" 
+                 style="font-size: 1.125rem;">
+                Watch Video
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <style>
+          /* Video styling to ensure responsiveness */
+          .row iframe {
+            max-width: 100%;
+            height: auto;
+          }
+        
+          /* Text Section Styling */
+          .col-md-6 p {
+            font-size: 1.125rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+          }
+        
+          .col-md-6 h4 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+          }
+        
+          /* Responsive Design for smaller screens */
+          @media (max-width: 768px) {
+            .col-md-6 h4 {
+              font-size: 1.5rem;
+            }
+        
+            .col-md-6 p {
+              font-size: 1rem;
+            }
+        
+            .col-md-6 a {
+              font-size: 1rem;
+            }
+          }
+        </style>
+        
+        
+        <div class="container my-5">
+          <div class="row align-items-start">
+            <!-- Left Side: Video -->
+            <div class="col-md-6 d-flex justify-content-center">
+              <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 400px;">
+                <iframe 
+                  src="https://www.youtube.com/embed/3TN4otAxzZk" 
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+        
+            <!-- Right Side: Description -->
+            <div class="col-md-6">
+              <h4 class="fw-bold text-primary" style="font-size: 2rem; margin-bottom: 1rem;">Chest Workout</h4>
+              <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+                A chest workout in the gym typically focuses on strengthening and sculpting the muscles
+                of the chest, including the pectoralis major and minor. Common exercises include the
+                bench press (flat, incline, and decline), dumbbell presses, chest flyes, and push-ups.
+                These exercises target different angles of the chest to promote overall muscle development
+                and endurance. Proper form, progressive overload, and sufficient rest are essential
+                for maximizing muscle growth and strength gains. A well-rounded chest workout can also
+                enhance posture and improve upper body performance.
+              </p>
+              <a href="https://www.youtube.com/watch?v=3TN4otAxzZk" 
+                 target="_blank" 
+                 class="text-decoration-underline text-primary" 
+                 style="font-size: 1.125rem;">
+                Watch Video
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <style>
+          /* Video styling to ensure responsiveness */
+          .row iframe {
+            max-width: 100%;
+            height: auto;
+          }
+        
+          /* Text Section Styling */
+          .col-md-6 p {
+            font-size: 1.125rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+          }
+        
+          .col-md-6 h4 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+          }
+        
+          /* Responsive Design for smaller screens */
+          @media (max-width: 768px) {
+            .col-md-6 h4 {
+              font-size: 1.5rem;
+            }
+        
+            .col-md-6 p {
+              font-size: 1rem;
+            }
+        
+            .col-md-6 a {
+              font-size: 1rem;
+            }
+          }
+        </style>
+        
+        
+        <div class="container my-5">
+          <div class="row align-items-start">
+            <!-- Left Side: Video -->
+            <div class="col-md-6 d-flex justify-content-center">
+              <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 400px;">
+                <iframe 
+                  src="https://www.youtube.com/embed/g42CMLdOGnc" 
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+        
+            <!-- Right Side: Description -->
+            <div class="col-md-6">
+              <h4 class="fw-bold text-primary" style="font-size: 2rem; margin-bottom: 1rem;">Back Workout</h4>
+              <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+                Back workouts in the gym target the muscles in your upper, middle, and lower 
+                back to improve strength, posture, and overall muscle tone. Common exercises
+                include pull-ups, deadlifts, rows, lat pulldowns, and hyperextensions, 
+                which help strengthen the latissimus dorsi, trapezius, rhomboids, and erector spinae.
+                These exercises not only enhance athletic performance but also support spinal health
+                and reduce the risk of injury by promoting a balanced body. Regular back training
+                improves posture, reduces back pain, and contributes to a well-rounded physique.
+              </p>
+              <a href="https://www.youtube.com/watch?v=g42CMLdOGnc" 
+                 target="_blank" 
+                 class="text-decoration-underline text-primary" 
+                 style="font-size: 1.125rem;">
+                Watch Video
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <style>
+          /* Video styling to ensure responsiveness */
+          .row iframe {
+            max-width: 100%;
+            height: auto;
+          }
+        
+          /* Text Section Styling */
+          .col-md-6 p {
+            font-size: 1.125rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+          }
+        
+          .col-md-6 h4 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+          }
+        
+          /* Responsive Design for smaller screens */
+          @media (max-width: 768px) {
+            .col-md-6 h4 {
+              font-size: 1.5rem;
+            }
+        
+            .col-md-6 p {
+              font-size: 1rem;
+            }
+        
+            .col-md-6 a {
+              font-size: 1rem;
+            }
+          }
+        </style>
+        
+        
+       
+        <div class="container my-5">
+          <div class="row align-items-start">
+            <!-- Left Side: Video -->
+            <div class="col-md-6 d-flex justify-content-center">
+              <div style="position: relative; padding-top: 56.25%; width: 100%; max-width: 400px;">
+                <iframe 
+                  src="https://www.youtube.com/embed/A9F3bV335nA" 
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+        
+            <!-- Right Side: Description -->
+            <div class="col-md-6">
+              <h4 class="fw-bold text-primary" style="font-size: 2rem; margin-bottom: 1rem;">Biceps and Triceps Workout</h4>
+              <p style="font-size: 1.125rem; color: #555; line-height: 1.6;">
+                Biceps and triceps workouts in the gym focus on strengthening the muscles
+                of the upper arms. Biceps exercises, like bicep curls and hammer curls,
+                primarily target the front of the upper arm, helping to build strength and size. 
+                Triceps exercises, such as triceps dips, pushdowns, and close-grip bench presses,
+                focus on the muscles at the back of the upper arm, improving arm definition and strength.
+                Combining these exercises in a balanced workout helps enhance overall arm development 
+                and strength, often incorporating variations in weight and repetitions for maximum results.
+              </p>
+              <a href="https://www.youtube.com/watch?v=A9F3bV335nA" target="_blank" class="text-decoration-underline text-primary" style="font-size: 1.125rem;">
+                Watch Video
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <style>
+          /* Ensure video is responsive */
+          .row iframe {
+            max-width: 100%;
+            height: auto;
+          }
+        
+          /* Text styling for the description section */
+          .col-md-6 p {
+            font-size: 1.125rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+          }
+        
+          .col-md-6 h4 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+          }
+        
+          /* Ensure proper spacing and text clarity */
+          .col-md-6 a {
+            font-size: 1.125rem;
+            text-decoration: underline;
+            color: #007bff;
+          }
+        
+          /* Responsive Design for smaller screens */
+          @media (max-width: 768px) {
+            .col-md-6 h4 {
+              font-size: 1.5rem;
+            }
+        
+            .col-md-6 p {
+              font-size: 1rem;
+            }
+        
+            .col-md-6 a {
+              font-size: 1rem;
+            }
+          }
+        </style>
+        
+        
+        
+    
+        <div class="ready-section d-flex flex-column justify-content-center align-items-center text-center">
+          <h2 class="fw-bold">ARE YOU READY?</h2>
+          <p class="mb-4">Transform your training. Group strength training redefined.</p>
+          <a href="https://www.google.com/maps/place/Pokhara+View+Point/@28.1980456,83.89141,14.7z/data=!4m15!1m8!3m7!1s0x3995eacdd985f723:0x267d4a463c4ff228!2sPumdi+Bhumdi!3b1!8m2!3d28.2048839!4d83.9055997!16s%2Fm%2F04n0vw6!3m5!1s0x3995eab55754af63:0xdcdd31b21a070d98!8m2!3d28.1881678!4d83.9313734!16s%2Fg%2F1vnrp06t?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D"
+             class="btn btn-custom px-4 py-2" target="_blank">FIND OUR LOCATION</a>
+        </div>
+        
+        <div class="follow-us mt-4">
+          <p class="mb-2">Follow Us:</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/pradipbaral123" target="_blank" class="social-icon">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/pradipbaral123" target="_blank" class="social-icon">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.youtube.com/@bpgamer7554" target="_blank" class="social-icon">
+              <i class="fab fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    
+      <!-- Add Font Awesome CDN for icons -->
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+      
+      <style>
+        .ready-section {
+          text-align: center;
+          margin-top: 50px;
+        }
+      
+        .btn-custom {
+          background-color: #007bff;
+          color: white;
+          text-decoration: none;
+          border-radius: 5px;
+        }
+      
+        .follow-us {
+          margin-top: 20px;
+          margin-bottom: 50px;
+        }
+      
+        .follow-us .social-icons {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+        }
+      
+        .follow-us .social-icon {
+          font-size: 1.5rem;
+          color: #333;
+          text-decoration: none;
+          transition: color 0.3s;
+        }
+      
+        .follow-us .social-icon:hover {
+          color: #007bff;
+        }
+      
+        /* Responsive design for smaller screens */
+        @media (max-width: 768px) {
+          .social-icons {
+            gap: 15px;
+          }
+          .social-icon {
+            font-size: 1.2rem;
+          }
+        }
+      </style>
+    
+
+      <!-- Bootstrap JS -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  {% endblock body %}
+
+                

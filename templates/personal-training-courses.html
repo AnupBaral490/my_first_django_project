@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block homeactive %} active {% endblock homeactive %}
+{% block title %}Home{% endblock title %}
+
+
+
+{% block body %}
+
+<!-- Frontend: Personal Trainer Criteria Section -->
+<section class="trainer-criteria py-5 bg-light">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="row text-center mb-5">
+      <div class="col">
+        <h2 class="display-4 fw-bold">Become a Professional Personal Trainer</h2>
+        <p class="lead text-muted">Discover the key qualifications and skills required to succeed as a personal trainer.</p>
+      </div>
+    </div>
+
+    <!-- Criteria Cards -->
+    <div class="row">
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Educational Qualifications</h5>
+            <p class="card-text">
+              - Degree in Exercise Science, Kinesiology, or related fields.<br>
+              - Attendance at professional fitness workshops.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Certifications</h5>
+            <p class="card-text">
+              - Certifications like NASM, ACE, or ISSA.<br>
+              - CPR and First Aid Certification.<br>
+              - Specialized certifications (e.g., yoga, strength training).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Hands-On Experience</h5>
+            <p class="card-text">
+              - Practical experience with individual and group training.<br>
+              - Specialization in working with specific populations (e.g., athletes or seniors).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Skillset</h5>
+            <p class="card-text">
+              - Strong communication and motivational skills.<br>
+              - Analytical skills to assess fitness levels.<br>
+              - Adaptability to tailor training programs.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Fitness Knowledge</h5>
+            <p class="card-text">
+              - Expertise in fitness trends like HIIT and cross-training.<br>
+              - Familiarity with gym equipment and wearable technology.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card border-0 shadow h-100">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Continuous Learning</h5>
+            <p class="card-text">
+              - Participation in ongoing education programs.<br>
+              - Staying updated with industry research and innovations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trainer-criteria {
+  background-color: #f9f9f9;
+}
+.card {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card-title {
+  color: #e63946;
+}
+</style>
+
+<div class="form-container">
+  <h1>Personal Trainer Application Form</h1>
+  <form method="POST" enctype="multipart/form-data">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <div class="form-group">
+          <label for="first_name">First Name:</label>
+          <input type="text" id="first_name" name="first_name" required>
+      </div>
+
+      <div class="form-group">
+          <label for="last_name">Last Name:</label>
+          <input type="text" id="last_name" name="last_name" required>
+      </div>
+
+      <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+          <label for="phone">Phone Number:</label>
+          <input type="text" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+          <label for="qualifications">Qualifications:</label>
+          <textarea id="qualifications" name="qualifications" rows="4" required></textarea>
+      </div>
+
+      <div class="form-group">
+          <label for="photo">Upload Photo:</label>
+          <input type="file" id="photo" name="photo" required>
+      </div>
+
+      <div class="form-group">
+          <label for="document">Upload Qualification Document:</label>
+          <input type="file" id="document" name="document" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Submit Application</button>
+  </form>
+</div>
+
+<style>
+
+  /* static/css/style.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+</style>
+
+
+
+
+{% endblock body %}

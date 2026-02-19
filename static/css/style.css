@@ -1,0 +1,33 @@
+.circle-img {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+   
+  }
+  
+
+  .text-primary {
+    color: #007bff; /* Customize the color */
+  }
+  
+  .ratio {
+    border-radius: 8px; /* Add rounded corners to the video */
+  }
+  
+  .ready-section {
+    background-color: #00bcd4; /* Aqua blue background */
+    color: white; /* White text color */
+    padding: 50px 0; /* Spacing */
+    text-align: center; /* Center align text */
+  }
+  .btn-custom {
+    background-color: white;
+    color: #00bcd4;
+    border: none;
+    font-weight: bold;
+  }
+  .btn-custom:hover {
+    background-color: #ffffffcc; /* Slightly lighter hover effect */
+    color: #0097a7; /* Darker text on hover */
+  }

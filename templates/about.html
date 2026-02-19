@@ -1,0 +1,239 @@
+
+{% extends "base.html" %}
+{% block aboutactive %} active {% endblock aboutactive %}
+{% block title %}About {% endblock title %}
+
+
+
+{% block body %}
+   
+      <!--<div class="container my-3">
+        <h2 class="text-center my-3 py-3">About Training Center</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://media.istockphoto.com/id/1356364287/photo/close-up-focus-on-persons-hands-typing-on-the-desktop-computer-backlit-keyboard-screens-show.jpg?b=1&s=612x612&w=0&k=20&c=gmCeQtZj_tBo32I9McGpKy79EyXKLLjAj1DMx9Kfe0k=" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Designer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://img.freepik.com/free-photo/cyber-security-expert-working-with-technology-neon-lights_23-2151645607.jpg?size=626&ext=jpg&ga=GA1.1.1880011253.1728691200&semt=ais_hybrid" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Developer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+      
+          <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+              <img src="https://i.pinimg.com/736x/38/0b/ca/380bca7954f55aec664bf03624f4126e.jpg" class="card-img-top" alt="..." width="400" height="200">
+              <div class="card-body">
+                <h5 class="card-title">Entertainer</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Click for Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>-->
+  
+
+      <div class="container my-5">
+        <div class="text-center mb-5">
+            <h1>About Us</h1>
+            <p class="lead">Empowering you to reach your fitness goals, one session at a time.</p>
+        </div>
+        
+        <!-- Center's Story -->
+        <div class="row mb-5">
+            <div class="col-md-6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1QImM7R8quHtwnowrjbN9Yy-hx4dTX016SQ&s" alt="Gym Image" class="img-fluid rounded" width="500" height="400">
+            </div>
+            <div class="col-md-6 d-flex align-items-center">
+                <div>
+                    <h2>Our Story</h2>
+                    <p>Founded in 2015, our fitness center is dedicated to providing top-notch facilities and certified trainers. Our mission is to inspire and motivate individuals to achieve their fitness goals through comprehensive training programs and a supportive community.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meet the Trainers -->
+        <div class="text-center mb-5">
+            <h2>Meet Our Trainers</h2>
+            <p>Our certified trainers are here to guide you every step of the way.</p>
+        </div>
+        <div class="row text-center">
+            <div class="col-md-4">
+                <img src="/static/img/bp.jpeg" class="rounded-circle mb-3" alt="Trainer 1" width="300" height="300">
+                <h4>Pradip Baral</h4>
+                <p>Strength & Conditioning Coach</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/img/bp2.jpeg" class="rounded-circle mb-3" alt="Trainer 2" width="300" height="300">
+                <h4>Indra Prasad Baral</h4>
+                <p>Yoga & Wellness Instructor</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/img/slider10.jpeg" class="rounded-circle mb-3" alt="Trainer 3" width="300" height="300">
+                <h4>Prakash Baral</h4>
+                <p>HIIT & Cardio Specialist</p>
+            </div>
+        </div>
+
+        <!-- Why Choose Us -->
+        <div class="text-center mt-5">
+            <h2>Why Choose Us?</h2>
+            <p>We offer state-of-the-art facilities, experienced trainers, and a welcoming environment to help you achieve your fitness goals.</p>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <h4><i class="bi bi-check-circle"></i> Certified Trainers</h4>
+                <p>All of our trainers are certified and experienced in their respective fields.</p>
+            </div>
+            <div class="col-md-4">
+                <h4><i class="bi bi-check-circle"></i> Specialized Programs</h4>
+                <p>We offer tailored programs for weight loss, muscle gain, and overall fitness.</p>
+            </div>
+            <div class="col-md-4">
+                <h4><i class="bi bi-check-circle"></i> Client Testimonials</h4>
+                <p>Hear from our satisfied clients and see how we’ve helped transform their lives.</p>
+            </div>
+        </div>
+    </div>
+
+    <style>
+      /* General Container Styling */
+.container {
+  padding: 20px;
+}
+
+/* Section Title Styling */
+.text-center h1, 
+.text-center h2 {
+  font-weight: bold;
+  color: #333;
+}
+
+.text-center p.lead {
+  color: #555;
+  font-size: 1.2rem;
+}
+
+/* Image Styling */
+.img-fluid {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Rounded Circle Images for Trainers */
+.rounded-circle {
+  border: 3px solid #ddd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rounded-circle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* About Us Section Spacing */
+.row.mb-5, .row.mt-4 {
+  margin-bottom: 30px;
+}
+
+/* Text Content Styling */
+h2 {
+  color: #007BFF;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #666;
+  line-height: 1.8;
+}
+
+/* Why Choose Us Icon Styling */
+.bi-check-circle {
+  color: #28a745;
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
+
+/* Trainer Section Styling */
+.text-center .col-md-4 h4 {
+  margin-top: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.text-center .col-md-4 p {
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Hover Effect on Trainer Cards */
+.text-center .col-md-4:hover {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px 0;
+  transition: background 0.3s ease;
+}
+
+/* About Us Image Alignment */
+.col-md-6 img {
+  margin-bottom: 20px;
+}
+
+/* Why Choose Us Section Styling */
+.row.mt-4 h4 {
+  font-weight: 600;
+  color: #444;
+}
+
+.row.mt-4 p {
+  color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .text-center {
+    padding: 0 15px;
+  }
+
+  .col-md-6 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .col-md-4 {
+    margin-bottom: 20px;
+  }
+}
+</style>
+
+   
+
+      <div class="conatainer my-3">
+        <h2 class="my-4 text-center">Informative Video</h2>
+        <div class="embed-responsive embed-responsive-21by9">
+          <iframe class="embed-responsive-item " src="https://www.youtube.com/embed/zSvBTWlCpic" allowfullscreen></iframe>
+        </div>
+        <p>
+          Joining a fitness training center helps improve physical health,
+           build strength, and enhance overall well-being. It provides access
+            to professional trainers, structured workout plans, and modern equipment.
+             Group classes and personal training sessions boost motivation, ensuring 
+             consistency and better results. Additionally, fitness centers foster a 
+             supportive community, making exercise enjoyable and sustainable.</p>
+      </div>
+
+      {% endblock body %}
+
